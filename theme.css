@@ -1,0 +1,295 @@
+/* ============================================
+   Tranquility Base Hotel + Casino
+   Obsidian Theme — based on Arctic Monkeys LP
+   ============================================ */
+
+.theme-dark {
+
+  /* --- Base Color Ramp --- */
+  --color-base-00: #0D0B0E;
+  --color-base-05: #111013;
+  --color-base-10: #161518;
+  --color-base-20: #1D1C1F;
+  --color-base-25: #242327;
+  --color-base-30: #2E2D31;
+  --color-base-35: #3A3A3D;
+  --color-base-40: #505053;
+  --color-base-50: #6A6A6D;
+  --color-base-60: #919194;
+  --color-base-70: #B8B8BA;
+  --color-base-100: #E8E8EA;
+
+  /* --- Accent (Amber/Gold) --- */
+  --accent-h: 30;
+  --accent-s: 55%;
+  --accent-l: 49%;
+  --color-accent: #C4803A;
+  --color-accent-hover: #E8A84C;
+  --interactive-accent: #C4803A;
+  --interactive-accent-hover: #E8A84C;
+
+  /* --- App Chrome --- */
+  --background-primary:          var(--color-base-00);
+  --background-primary-alt:      var(--color-base-05);
+  --background-secondary:        var(--color-base-10);
+  --background-secondary-alt:    var(--color-base-20);
+  --background-modifier-border:  var(--color-base-25);
+  --background-modifier-hover:   var(--color-base-20);
+  --background-modifier-active-hover: var(--color-base-25);
+  --background-modifier-form-field: var(--color-base-10);
+
+  /* --- Text --- */
+  --text-normal:        var(--color-base-100);
+  --text-muted:         var(--color-base-60);
+  --text-faint:         var(--color-base-50);
+  --text-on-accent:     #0D0B0E;
+  --text-error:         #C0504A;
+  --text-accent:        #C4803A;
+  --text-accent-hover:  #E8A84C;
+
+  /* --- Links --- */
+  --link-color:          #C4803A;
+  --link-color-hover:    #E8A84C;
+  --link-unresolved-color: var(--text-error);
+  --link-external-color: #C4803A;
+
+  /* --- Titles & Headers --- */
+  --h1-color: var(--color-base-100);
+  --h2-color: var(--color-base-100);
+  --h3-color: var(--color-base-70);
+  --h4-color: var(--color-base-60);
+  --h5-color: var(--color-base-60);
+  --h6-color: var(--color-base-50);
+
+  --h1-size: 1.6em;
+  --h2-size: 1.35em;
+  --h3-size: 1.15em;
+
+  /* --- Editor --- */
+  --caret-color: #C4803A;
+  --text-selection: rgba(196, 128, 58, 0.2);
+  --background-modifier-cover: rgba(13, 11, 14, 0.8);
+
+  /* --- Code blocks --- */
+  --code-background: var(--color-base-10);
+  --code-normal: #B8B8BA;
+  --code-comment: var(--color-base-50);
+  --code-tag: #C4803A;
+  --code-string: #E8A84C;
+  --code-keyword: #C4803A;
+
+  /* --- File tree / Sidebar --- */
+  --nav-item-color:              var(--color-base-60);
+  --nav-item-color-hover:        var(--color-base-100);
+  --nav-item-color-active:       #E8A84C;
+  --nav-item-background-hover:   var(--color-base-20);
+  --nav-item-background-active:  var(--color-base-25);
+  --nav-collapse-icon-color:     var(--color-base-40);
+  --nav-indentation-guide-color: var(--color-base-30);
+
+  /* --- Tabs --- */
+  --tab-background-active:       var(--color-base-00);
+  --tab-text-color-active:       var(--color-base-100);
+  --tab-text-color:              var(--color-base-50);
+  --tab-outline-color:           var(--color-base-25);
+
+  /* --- Scrollbar --- */
+  --scrollbar-bg:        transparent;
+  --scrollbar-thumb-bg:  var(--color-base-30);
+  --scrollbar-active-thumb-bg: var(--color-base-40);
+
+  /* --- Dividers & Borders --- */
+  --divider-color:       var(--color-base-20);
+  --divider-color-hover: var(--color-base-35);
+
+  /* --- Prompts & Modals --- */
+  --prompt-background:   var(--color-base-10);
+  --modal-background:    var(--color-base-10);
+
+  /* --- Tags --- */
+  --tag-color:           #C4803A;
+  --tag-background:      rgba(196, 128, 58, 0.12);
+  --tag-background-hover: rgba(196, 128, 58, 0.22);
+  --tag-border-color:    rgba(196, 128, 58, 0.3);
+
+  /* --- Checkboxes --- */
+  --checkbox-color:          #C4803A;
+  --checkbox-color-hover:    #E8A84C;
+  --checkbox-border-color:   var(--color-base-40);
+  --checklist-done-color:    var(--color-base-50);
+
+  /* --- Blockquote --- */
+  --blockquote-border-color: #C4803A;
+  --blockquote-color:        var(--color-base-60);
+
+  /* --- Indentation guides --- */
+  --indentation-guide-color: var(--color-base-25);
+  --indentation-guide-color-active: #C4803A;
+
+  /* --- Callouts --- */
+  --callout-default: 30, 55%, 49%;
+}
+
+
+/* ============================================
+   SIDEBAR & FILE TREE
+   ============================================ */
+
+/* Sidebar background */
+.nav-folder-title,
+.nav-file-title {
+  border-radius: 4px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+/* Active file in tree gets amber glow */
+.nav-file-title.is-active {
+  color: #E8A84C;
+  background-color: var(--color-base-20);
+  border-left: 2px solid #C4803A;
+  padding-left: calc(var(--nav-indentation-padding) - 2px);
+}
+
+/* Folder titles slightly brighter than files */
+.nav-folder-title {
+  color: var(--color-base-70);
+  font-size: 0.85em;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* Vault name at bottom */
+.workspace-drawer-vault-name {
+  color: #C4803A;
+  font-size: 0.8em;
+  letter-spacing: 0.1em;
+}
+
+/* Left ribbon */
+.side-dock-ribbon {
+  background-color: var(--color-base-05);
+  border-right: 1px solid var(--color-base-20);
+}
+
+.side-dock-ribbon .side-dock-ribbon-action {
+  color: var(--color-base-50);
+}
+
+.side-dock-ribbon .side-dock-ribbon-action:hover {
+  color: #C4803A;
+}
+
+
+/* ============================================
+   EDITOR
+   ============================================ */
+
+/* Cursor line highlight */
+.cm-active.cm-line {
+  background-color: rgba(255, 255, 255, 0.025) !important;
+}
+
+/* Headings */
+.cm-header-1, .HyperMD-header-1 { color: var(--color-base-100); }
+.cm-header-2, .HyperMD-header-2 { color: var(--color-base-100); }
+.cm-header-3, .HyperMD-header-3 { color: var(--color-base-70); }
+.cm-header-4, .HyperMD-header-4 { color: var(--color-base-60); }
+.cm-header-5, .HyperMD-header-5 { color: var(--color-base-60); }
+.cm-header-6, .HyperMD-header-6 { color: var(--color-base-50); }
+
+/* Bold & italic in editor */
+.cm-strong { color: var(--color-base-100); font-weight: 700; }
+.cm-em      { color: var(--color-base-70);  font-style: italic; }
+
+/* Inline code */
+.cm-inline-code, code {
+  background-color: var(--color-base-10);
+  color: #E8A84C;
+  border-radius: 3px;
+  padding: 1px 4px;
+  font-size: 0.9em;
+}
+
+/* Blockquote left border */
+.HyperMD-quote, blockquote {
+  border-left: 3px solid #C4803A;
+  color: var(--color-base-60);
+  padding-left: 12px;
+}
+
+/* Horizontal rule */
+.cm-hr, hr {
+  border-color: var(--color-base-30);
+}
+
+/* Selected text */
+.cm-selectionBackground, ::selection {
+  background-color: rgba(196, 128, 58, 0.2) !important;
+}
+
+/* Search highlight */
+.cm-searchMatch {
+  background-color: rgba(196, 128, 58, 0.25);
+  outline: 1px solid rgba(196, 128, 58, 0.5);
+}
+
+.cm-searchMatch.cm-searchMatch-selected {
+  background-color: rgba(196, 128, 58, 0.45);
+}
+
+/* Internal links */
+.cm-hmd-internal-link {
+  color: #C4803A !important;
+}
+
+.cm-hmd-internal-link:hover {
+  color: #E8A84C !important;
+}
+
+/* Tags */
+.cm-hashtag {
+  color: #C4803A;
+}
+
+
+/* ============================================
+   READING VIEW
+   ============================================ */
+
+.markdown-reading-view a.internal-link {
+  color: #C4803A;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(196, 128, 58, 0.3);
+}
+
+.markdown-reading-view a.internal-link:hover {
+  color: #E8A84C;
+  border-bottom-color: #E8A84C;
+}
+
+.markdown-reading-view a.external-link {
+  color: #C4803A;
+}
+
+.markdown-reading-view code {
+  background-color: var(--color-base-10);
+  color: #E8A84C;
+}
+
+.markdown-reading-view pre code {
+  color: var(--color-base-70);
+}
+
+
+/* ============================================
+   SCROLLBARS
+   ============================================ */
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--color-base-30);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-base-40); }
